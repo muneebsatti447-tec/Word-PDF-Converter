@@ -1,0 +1,428 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f9ff;
+    color: #17213b;
+}
+
+.navbar {
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 9%;
+    background: white;
+    border-bottom: 1px solid #edf0f7;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    color: #192b50;
+}
+
+.logo span {
+    color: #635bff;
+}
+
+nav {
+    display: flex;
+    gap: 35px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #526079;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #635bff;
+}
+
+.hero {
+    min-height: 490px;
+    padding: 85px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    background: linear-gradient(120deg, #f1f2ff, #ffffff);
+}
+
+.hero-content {
+    max-width: 540px;
+}
+
+.tag {
+    display: inline-block;
+    background: #e8e7ff;
+    color: #635bff;
+    padding: 10px 16px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 22px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    line-height: 1.15;
+    color: #17213b;
+}
+
+.hero h1 span {
+    color: #635bff;
+}
+
+.hero p {
+    color: #69758c;
+    line-height: 1.8;
+    margin: 22px 0 30px;
+    font-size: 16px;
+}
+
+.main-btn {
+    display: inline-block;
+    text-decoration: none;
+    background: #635bff;
+    color: white;
+    padding: 15px 27px;
+    border-radius: 9px;
+    font-weight: bold;
+    box-shadow: 0 8px 20px #635bff35;
+    transition: 0.3s;
+}
+
+.main-btn:hover {
+    background: #4941df;
+    transform: translateY(-3px);
+}
+
+.document-illustration {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.doc {
+    background: white;
+    width: 155px;
+    height: 190px;
+    border-radius: 15px;
+    box-shadow: 0 15px 40px #17213b12;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 13px;
+}
+
+.doc-icon {
+    font-size: 30px;
+    font-weight: 900;
+    color: #635bff;
+    background: #eeedff;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.pdf-doc .doc-icon {
+    color: #ed525c;
+    background: #fff0f0;
+    font-size: 24px;
+}
+
+.doc h3 {
+    font-size: 17px;
+}
+
+.doc p {
+    margin: 0;
+    font-size: 12px;
+}
+
+.arrow {
+    font-size: 30px;
+    color: #635bff;
+}
+
+.converter-section {
+    padding: 85px 20px;
+    text-align: center;
+}
+
+.section-heading span,
+.about-section span {
+    color: #635bff;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.section-heading h2,
+.about-section h2 {
+    font-size: 35px;
+    margin: 15px 0;
+}
+
+.section-heading p,
+.about-section p {
+    color: #758096;
+    line-height: 1.7;
+}
+
+.converter-box {
+    max-width: 650px;
+    background: white;
+    padding: 35px;
+    margin: 40px auto 0;
+    border-radius: 18px;
+    box-shadow: 0 15px 50px #17213b10;
+}
+
+.upload-area {
+    display: block;
+    border: 2px dashed #bfc2f7;
+    background: #fafaff;
+    border-radius: 14px;
+    padding: 40px 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.upload-area:hover,
+.upload-area.dragover {
+    border-color: #635bff;
+    background: #f1f0ff;
+}
+
+.upload-icon {
+    font-size: 35px;
+    color: #635bff;
+    background: #eae9ff;
+    width: 65px;
+    height: 65px;
+    border-radius: 15px;
+    display: grid;
+    place-items: center;
+    margin: 0 auto 18px;
+}
+
+.upload-area h3 {
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.upload-area p {
+    color: #8790a5;
+    font-size: 14px;
+}
+
+.file-format {
+    display: inline-block;
+    margin-top: 20px;
+    color: #635bff;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.file-info {
+    display: none;
+    margin-top: 20px;
+    padding: 15px;
+    background: #f1f0ff;
+    border-radius: 9px;
+    justify-content: space-between;
+    align-items: center;
+    overflow-wrap: anywhere;
+    gap: 10px;
+}
+
+#removeFile {
+    border: none;
+    background: transparent;
+    color: #ed525c;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.convert-btn {
+    width: 100%;
+    border: none;
+    background: #635bff;
+    color: white;
+    padding: 17px;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.convert-btn:hover {
+    background: #4941df;
+}
+
+.convert-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.progress-container {
+    display: none;
+    margin-top: 25px;
+    text-align: left;
+}
+
+.progress-text {
+    font-size: 14px;
+    margin-bottom: 10px;
+    color: #635bff;
+}
+
+.progress-bar {
+    height: 9px;
+    background: #eeeeF8;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    width: 0;
+    height: 100%;
+    background: #635bff;
+    transition: width 0.3s;
+}
+
+.message {
+    margin-top: 20px;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.message.error {
+    color: #e34856;
+}
+
+.message.success {
+    color: #159b65;
+}
+
+.features {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+    font-size: 12px;
+    color: #64718a;
+}
+
+.about-section {
+    padding: 70px 20px;
+    text-align: center;
+    background: white;
+}
+
+.about-section p {
+    max-width: 550px;
+    margin: auto;
+}
+
+footer {
+    background: #17213b;
+    color: white;
+    padding: 30px 9%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+footer .logo {
+    color: white;
+}
+
+footer p {
+    color: #c2c8d5;
+    font-size: 13px;
+}
+
+@media(max-width: 850px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .document-illustration {
+        margin-top: 25px;
+    }
+}
+
+@media(max-width: 550px) {
+    .navbar {
+        padding: 0 5%;
+        height: auto;
+        min-height: 75px;
+        flex-wrap: wrap;
+        gap: 15px;
+        padding-top: 15px;
+        padding-bottom: 15px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .hero {
+        padding: 60px 6%;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .document-illustration {
+        gap: 8px;
+    }
+
+    .doc {
+        width: 115px;
+        height: 155px;
+    }
+
+    .converter-box {
+        padding: 20px;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}
